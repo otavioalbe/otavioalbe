@@ -16,21 +16,21 @@
 
 ---
 
-## 👋 Sobre mim
+## Sobre mim
 
 Sou **founder e CTO** da **A+ Marketplace Digital** e **co-founder e CTO** do **Grupo Captar**. Nas duas, cuido da tecnologia de ponta a ponta: arquitetura, produto, código e deploy. Desenvolvedor **fullstack** com base sólida em Programação Orientada a Objetos, estruturas de dados e algoritmos.
 
-- 🚀 Construo produtos do zero até clientes pagantes em produção
-- 🏗️ Back-end com **Java + Spring Boot**, **PostgreSQL**, **Redis** e mensageria com **Kafka**
-- 🎨 Front-end com **Vue/Nuxt**, **React**, **TypeScript** e **Tailwind**
-- 🤖 Desenvolvimento orientado por **IA**: coordeno agentes especializados (back-end, front-end, QA e docs) sobre uma base de contexto versionada
-- 🩺 Antes, atuei no **Portal do TelessaúdeRS**, plataforma de saúde pública de alcance nacional
+-  Construo produtos do zero até clientes pagantes em produção
+-  Back-end com **Java + Spring Boot**, **PostgreSQL**, **Redis** e mensageria com **Kafka**
+-  Front-end com **Vue/Nuxt**, **React**, **TypeScript** e **Tailwind**
+-  Desenvolvimento orientado por **IA**: coordeno agentes especializados (back-end, front-end, QA e docs) sobre uma base de contexto versionada
+-  Atuei no **Portal do TelessaúdeRS**, plataforma de saúde pública de alcance nacional
 
 ---
 
-## 🏢 Empresas
+## Empresas
 
-### 🅰️ A+ Marketplace Digital · <sub>Founder & CTO · set. 2026 – hoje</sub>
+### A+ Marketplace Digital · <sub>Founder & CTO · set. 2026 – hoje</sub>
 
 Marketplace digital de conhecimento que conecta **criadores de conteúdo** a compradores de **cursos, ebooks e produtos educacionais**.
 
@@ -52,7 +52,7 @@ Marketplace digital de conhecimento que conecta **criadores de conteúdo** a com
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" />
 </p>
 
-### 🏠 [Grupo Captar](https://www.grupocaptar.com.br) · <sub>Co-founder & CTO</sub>
+### [Grupo Captar](https://www.grupocaptar.com.br) · <sub>Co-founder & CTO</sub>
 
 Plataforma SaaS por assinatura para **corretores e imobiliárias**, em produção com clientes pagantes. Num só lugar, o assinante tem um **CRM completo** (funil, visitas, locação, financeiro e contratos), um **mini-site próprio** para mandar no WhatsApp e vitrine no **portal imobiliário nacional**.
 
@@ -75,7 +75,7 @@ Plataforma SaaS por assinatura para **corretores e imobiliárias**, em produçã
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 <table>
   <tr>
@@ -98,12 +98,12 @@ Plataforma SaaS por assinatura para **corretores e imobiliárias**, em produçã
 
 ---
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/otavioalbe/dashboard-financeiro">Dashboard Financeiro</a></h3>
+      <h3><a href="https://github.com/otavioalbe/dashboard-financeiro">Dashboard Financeiro</a></h3>
       <p>Sistema financeiro distribuído com <b>5 microsserviços</b>, API Gateway com validação JWT centralizada, eventos em tempo real via <b>Kafka</b> e banco dedicado por serviço. CI/CD com GitHub Actions até a <b>AWS EC2</b>.</p>
       <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
       <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
@@ -113,7 +113,7 @@ Plataforma SaaS por assinatura para **corretores e imobiliárias**, em produçã
       <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>⚖️ <a href="https://github.com/otavioalbe/laura-albuquerque-advogada">Site de Advocacia</a></h3>
+      <h3><a href="https://github.com/otavioalbe/laura-albuquerque-advogada">Site de Advocacia</a></h3>
       <p>Site institucional para advocacia em Direito de Família e Sucessões, com foco em performance e responsividade. <a href="https://laura-albuquerque-advogada.vercel.app"><b>Ver ao vivo →</b></a></p>
       <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -124,13 +124,13 @@ Plataforma SaaS por assinatura para **corretores e imobiliárias**, em produçã
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/otavioalbe/cnn-classificacao-digitos">CNN — Classificação de Dígitos</a></h3>
+      <h3><a href="https://github.com/otavioalbe/cnn-classificacao-digitos">CNN — Classificação de Dígitos</a></h3>
       <p>Rede neural convolucional para reconhecimento de dígitos manuscritos, explorando arquitetura e avaliação do modelo.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🎲 <a href="https://github.com/otavioalbe/sorteio-service">Sorteio Service</a></h3>
+      <h3><a href="https://github.com/otavioalbe/sorteio-service">Sorteio Service</a></h3>
       <p>API de controle de apostas com Spring Boot, acompanhada de um <a href="https://github.com/otavioalbe/frontend-sorteio-service">front-end</a> em JavaScript puro.</p>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
       <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
